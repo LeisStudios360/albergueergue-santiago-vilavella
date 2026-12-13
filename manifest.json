@@ -1,9 +1,8 @@
 {
- "theme_color": "#F0ECE1",
  "start_url": "index.htm?installed=true",
- "name": "Albergue Santiago de Vilavella 1 (Duplicado)",
- "display": "fullscreen",
  "background_color": "#F0ECE1",
+ "display": "fullscreen",
+ "theme_color": "#F0ECE1",
  "icons": [
   {
    "type": "image/png",
@@ -40,5 +39,6 @@
    "src": "misc/icon16.png",
    "sizes": "16x16"
   }
- ]
+ ],
+ "name": "Albergue Santiago de Vilavella 2 (Duplicado)"
 }

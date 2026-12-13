@@ -5,96 +5,115 @@
 ### URL
 LinkBehaviour_31D7A8DD_6144_F9AB_41C8_2385F370087C.source = https://maps.app.goo.gl/VY4ZA89Bhn4Aoqg76
 LinkBehaviour_31611F5C_7C6B_98AC_41AE_6D9642AC9020.source = https://maps.app.goo.gl/VY4ZA89Bhn4Aoqg76
+LinkBehaviour_1EF38AB8_76B3_1686_41D3_E02564B6A549.source = https://maps.app.goo.gl/bumDhssbSGv19T2b6
+LinkBehaviour_14C16583_768D_128A_41D6_EBE4EF8224CF.source = https://maps.app.goo.gl/bumDhssbSGv19T2b6
 
-## E-Learning
+## Hotspot
 
-### Nombre Puntuación
-score1.label = Puntuación 1
+### Texto
+HotspotPanoramaOverlayTextImage_0E112A29_631F_5309_41D0_AA6024A51632.text = DORMITORIOS
+HotspotPanoramaOverlayTextImage_0F5B6546_6313_517B_41CC_194F0088DC3E.text = DORMITORIOS
+HotspotPanoramaOverlayTextImage_08FB656F_631D_D109_41D2_89C60DCEC95D.text = DORMITORIOS
+HotspotPanoramaOverlayTextImage_3CC468DB_630D_5F09_41B2_D6B8BFDE6E0B.text = DORMITORIOS
+HotspotPanoramaOverlayTextImage_0F6C3098_631C_CF17_41BA_ECE0D0BEA01C.text = DORMITORIOS
+QuadHotspotPanoramaOverlayTextImage_17BB1425_7697_318E_41C2_926D3760FF68.text = ISLA DE SAN SIMON CESANTES
+HotspotPanoramaOverlayTextImage_16BBF5BA_7695_72FA_4198_016B8856D0E8.text = RECEPCIÓN
+HotspotPanoramaOverlayTextImage_389B17B3_63BE_8E7F_41B5_6CED755B84A8.text = SALIDA
+HotspotPanoramaOverlayTextImage_34541E81_638F_BE1B_41C7_4F8C18E0FE3A.text = SALIDA
+HotspotPanoramaOverlayTextImage_380B00B0_63BF_8279_41B8_E2CB087DEC88.text = SALIDA
+HotspotPanoramaOverlayTextImage_3058C2F2_63B1_87F9_41BE_0060DB67C2D6.text = SALIDA
+HotspotPanoramaOverlayTextImage_378CDBD8_63B6_8629_41A1_921F5685C786.text = SALIDA
+HotspotPanoramaOverlayTextImage_30777F8D_63B2_7E2B_41B8_42DC78144BA6.text = SALIDA
+HotspotPanoramaOverlayTextImage_305E7D41_63B7_821B_41D8_2DB5A1D3DE0F.text = SALIDA
+HotspotPanoramaOverlayTextImage_2FD39F59_7693_2F86_41C4_34519B4DD339.text = WIFI
 
-### Pantalla Fin de Tiempo
-quizTimeout_5546C456_67D0_A235_41B5_848130AC6D0A.title = - TIMEOUT -
-quizTimeout_5546C456_67D0_A235_41B5_848130AC6D0A.repeat = Repeat
-quizTimeout_5546C456_67D0_A235_41B5_848130AC6D0A.score = View Score
-
-### Pantalla Pregunta
-quizQuestion_554A1456_67D0_A235_419D_DD7F6499CD7B.ok = OK
-
-### Pantalla Reporte
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.title = - SCORE -
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.completion = Completed
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.questionsCorrect = Correct
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.downloadCSV = Download .csv
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.questionsIncorrect = Incorrect
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.items = Items Found
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.questions = Questions
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.repeat = Repeat
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.submitToLMS = Submit
-quizScore_55524456_67D0_A235_41CA_886C7B1BD3D5.elapsedTime = Time
+### Tooltip
+HotspotPanoramaOverlayArea_306D0F2A_7614_E903_41DB_73E5A5EB6142.toolTip = Planta 1
 
 ## Media
 
 ### Audio
-audiores_379E44F5_62BB_E7ED_41C1_0E3761DBCE3F.mp3Url = media/audio_31AD2401_62BA_2625_41B6_A5D2111BF730_es.mp3
+audiores_379E44F5_62BB_E7ED_41C1_0E3761DBCE3F.url = media/audio_31AD2401_62BA_2625_41B6_A5D2111BF730_es.mp3
 
 ### Floorplan
 
 ### Imágen
-imlevel_B9082EDB_AE30_B49B_41C7_1B347030D8B6.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_0.webp
-imlevel_B9083EDC_AE30_B49D_41B0_A92A758E8F6D.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_1.webp
-imlevel_B9080EDC_AE30_B49D_41D4_7BB1B8801EA2.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_2.webp
-imlevel_B9081EDC_AE30_B49D_41C2_FA13A8DEBD5C.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_3.webp
+imlevel_78091C33_6F61_487F_41D3_15F2FB9EF3DB.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_0.webp
+imlevel_7809FC33_6F61_487F_41C5_D58AB61DBA27.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_1.webp
+imlevel_7809EC33_6F61_487F_41D3_180C22543B4D.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_2.webp
+imlevel_7809DC33_6F61_487F_41D5_9E03383113F3.url = media/map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52_es_3.webp
+imlevel_4C51A432_6A74_83D0_41D3_5BC03BE0C84A.url = media/panorama_4877B252_6A7D_8450_41C2_C1C7DD90BC8D_HS_v0lxw0hm_es.webp
+imlevel_4D3215C7_6A74_8CB0_41C4_64E98B1330E5.url = media/panorama_4939D452_6A7C_8C50_41D7_394C1CE2D2D4_HS_5jce01i3_es.webp
+imlevel_4EAE60CA_6A74_84B0_41CA_A4F5200C8E1E.url = media/panorama_493E88AA_6A7F_84F0_41B6_4BB010E74EB4_HS_0819xdu1_es.webp
+imlevel_4EAF80B8_6A74_84D0_41D1_8B32CE4B9344.url = media/panorama_493E88AA_6A7F_84F0_41B6_4BB010E74EB4_HS_hq35ffz0_es.webp
+imlevel_4EAD60E2_6A74_8470_41D5_735D80B4B027.url = media/panorama_493E88AA_6A7F_84F0_41B6_4BB010E74EB4_HS_jpo6h2sn_es.webp
+imlevel_4E836739_6A74_8DD0_41CB_652F068BAF5D.url = media/panorama_493E88AA_6A7F_84F0_41B6_4BB010E74EB4_HS_ntgreabf_es.webp
+imlevel_4DEB6399_6A74_84D0_41D0_7F7D48837BB2.url = media/panorama_496DF9E8_6A7F_8470_418B_45B49906271C_HS_4dtpqbsj_es.webp
+imlevel_4C500468_6A74_8C70_41D6_8FC5F60E4EB7.url = media/panorama_4973938A_6A74_84B0_41B9_CC6A0A46B0A8_HS_qo07l926_es.webp
+imlevel_4E845727_6A74_8DF0_41D9_425CC118D1F1.url = media/panorama_497B0BDE_6A7C_8450_41C7_7D015A349DB8_HS_rnis33uh_es.webp
+imlevel_4C50B455_6A74_8C50_41D1_F7F7B4F37B3A.url = media/panorama_49DBDCDF_6A7D_7C50_41B6_6C245F9EBFBC_HS_keg0bru0_es.webp
+imlevel_77654139_6A53_85D0_41D1_1DFDE5E1798A.url = media/panorama_4A9B4289_6144_29AB_41D6_3C6173CB1704_HS_pvd7p618_es.webp
+imlevel_7765F126_6A53_85F0_41D1_2DD2F8158CF6.url = media/panorama_4A9E3A87_6147_D9A7_41D0_74F325DF2214_HS_a7m4yzgm_es.webp
+imlevel_7758A0E8_6A53_8470_41C4_81FD3D70BDA0.url = media/panorama_4A9E4445_6144_289B_41C9_CDC5CF224DEE_HS_pgi5v3b9_es.webp
+imlevel_775860CC_6A53_84B0_41CD_95064FD02E6C.url = media/panorama_4A9E4445_6144_289B_41C9_CDC5CF224DEE_HS_tk8s313z_es.webp
+imlevel_7766B0FE_6A53_8450_41D5_53DEEAB85C49.url = media/panorama_4A9E8C37_6144_38E7_41CE_07AC840B3A28_HS_jvls2re5_es.webp
+imlevel_775A7088_6A53_84B0_4190_6DC2A42D4C0B.url = media/panorama_4A9EF487_6144_69A7_41BB_3E0306B0E78B_HS_c9m8fv86_es.webp
+imlevel_4C59AF30_6A74_BDD0_41CD_EE03949448F2.url = media/popup_2C50C16D_76F5_139E_41DA_98737A40A306_es_0_0.webp
+imlevel_4C585F30_6A74_BDD0_41A8_E5C29DF2F6C3.url = media/popup_2C50C16D_76F5_139E_41DA_98737A40A306_es_0_1.webp
+imlevel_4C5EAF30_6A74_BDD0_41B6_2CD28E78528E.url = media/popup_2C50C16D_76F5_139E_41DA_98737A40A306_es_0_2.webp
+imlevel_4C5D5F30_6A74_BDD0_41DA_2B97A873D116.url = media/popup_2C50C16D_76F5_139E_41DA_98737A40A306_es_0_3.webp
+imlevel_4E813758_6A74_8C50_4134_163C445CCEC0.url = media/popup_37B2EBD0_767D_1686_41C2_479CB5CF413E_es_0_0.webp
+imlevel_4E81D758_6A74_8C50_41D0_FDDCE03124F1.url = media/popup_37B2EBD0_767D_1686_41C2_479CB5CF413E_es_0_1.webp
+imlevel_4E81F758_6A74_8C50_41AA_9A13BDC2C9C8.url = media/popup_37B2EBD0_767D_1686_41C2_479CB5CF413E_es_0_2.webp
+imlevel_4E819758_6A74_8C50_41D6_C5B1A8990AB0.url = media/popup_37B2EBD0_767D_1686_41C2_479CB5CF413E_es_0_3.webp
+imlevel_4E81A758_6A74_8C50_41B9_8B8699471124.url = media/popup_37B2EBD0_767D_1686_41C2_479CB5CF413E_es_0_4.webp
+imlevel_4FB0D5ED_6A74_8C70_41D3_4624D29CBE1C.url = media/popup_3F66287B_7617_D701_41B1_76C9E3150D8A_es_0_0.webp
+imlevel_4FB0F5ED_6A74_8C70_41C8_11E12AC6922D.url = media/popup_3F66287B_7617_D701_41B1_76C9E3150D8A_es_0_1.webp
+imlevel_4FB0E5ED_6A74_8C70_41D1_D57B1E08E840.url = media/popup_3F66287B_7617_D701_41B1_76C9E3150D8A_es_0_2.webp
+imlevel_4FADC66F_6A74_8C70_41B9_03330F70421B.url = media/popup_C5C92965_8BB8_1A89_41C0_E83468BC3178_es_0_0.webp
+imlevel_4FADE66F_6A74_8C70_41CB_2227286CA154.url = media/popup_C5C92965_8BB8_1A89_41C0_E83468BC3178_es_0_1.webp
+imlevel_4FAD966F_6A74_8C70_41D3_D2B374F1C934.url = media/popup_C5C92965_8BB8_1A89_41C0_E83468BC3178_es_0_2.webp
+imlevel_4FADA66F_6A74_8C70_41D0_185B27DBE2BF.url = media/popup_C5C92965_8BB8_1A89_41C0_E83468BC3178_es_0_3.webp
+imlevel_4FAC566F_6A74_8C70_418C_A7740130A393.url = media/popup_C5C92965_8BB8_1A89_41C0_E83468BC3178_es_0_4.webp
+
+### Popup Imágen
 
 ### Subtítulos de Audio
 
 ### Título
+panorama_4BF2276A_6A73_8C70_41D4_09DDD0C44230.label = 1
+panorama_4A9FEC86_6144_7999_41C3_7173FECC4D7C.label = 10
+panorama_4A9EF487_6144_69A7_41BB_3E0306B0E78B.label = 11
+panorama_49DBDCDF_6A7D_7C50_41B6_6C245F9EBFBC.label = 12
+panorama_4A9E4445_6144_289B_41C9_CDC5CF224DEE.label = 13
+panorama_4A9E8C37_6144_38E7_41CE_07AC840B3A28.label = 14
+panorama_4A9E1417_6144_28A7_41D1_390DF6D0C636.label = 15
+panorama_4A9E3A87_6147_D9A7_41D0_74F325DF2214.label = 15-A
+panorama_48AD2757_6A73_8C50_41A0_45448AB0D60D.label = 16
+panorama_4A9B4289_6144_29AB_41D6_3C6173CB1704.label = 16-A
+panorama_4A99A3A3_6147_EF9F_41C5_8433749E062E.label = 17
+panorama_4973938A_6A74_84B0_41B9_CC6A0A46B0A8.label = 17-A
+panorama_4808781C_6A74_83D0_41D4_AA0138E2D8F7.label = 18
+panorama_49E06714_6A77_8DD0_41D5_D8D24BBCF46C.label = 18-A
+panorama_499A05B8_6A75_8CD0_41C2_AF1454AAADD0.label = 19
+panorama_4A986218_6144_68A9_41D0_BF6CA1F64C84.label = 19-A
+panorama_499C52BF_6A7D_84D0_41DA_41889F4FFA37.label = 2
+panorama_4A9BEA2B_6144_78EF_41C8_383CCE5628A8.label = 20-A
+panorama_49A1FE3B_6A74_9FD0_419C_BAC1D49336B9.label = 21-A
+panorama_49808228_6A74_87F0_41C3_12DC2A81FCD8.label = 22-A
+panorama_4AA6275F_6144_E8A7_41CC_E087A791E6BA.label = 23
+panorama_49050220_6A7C_87F0_41D0_EE8264A4045A.label = 3
+panorama_497B0BDE_6A7C_8450_41C7_7D015A349DB8.label = 4
+panorama_493E88AA_6A7F_84F0_41B6_4BB010E74EB4.label = 5
+panorama_496DF9E8_6A7F_8470_418B_45B49906271C.label = 6
+panorama_4939D452_6A7C_8C50_41D7_394C1CE2D2D4.label = 7
+panorama_4877B252_6A7D_8450_41C2_C1C7DD90BC8D.label = 8
+panorama_4A9F24C9_6144_69AB_41CA_134B042FEFB3.label = 9
+photo_CAA990B5_8B98_0B89_41DF_C7ABB4FDC49C.label = IMG_1417
 photo_24255ACD_62FD_5713_41B8_FB7B718AA234.label = IMG_1420
 map_5FB4ED9F_66CF_906F_41CD_EBFC10227F52.label = IMG_1431 2
-panorama_7E8C9814_5876_4C50_41D4_1C9755233B33.label = IMG_20250303_094238_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_0.label = IMG_20250303_094238_00_merged_2026-04-06_20-42-31_capturadepantalla
-panorama_7DD250D5_5876_5DD0_41C7_F832B0326CC8.label = IMG_20250303_094637_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_1.label = IMG_20250303_094637_00_merged_2026-04-06_20-43-37_capturadepantalla
-panorama_7DD1994E_5876_4C30_41D3_E6901C4CC1A5.label = IMG_20250303_094917_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_2.label = IMG_20250303_094917_00_merged_2026-04-06_20-47-40_capturadepantalla
-panorama_7DD291A0_5876_BC70_41D0_D07D8EAB49A2.label = IMG_20250303_095301_00_merged
-panorama_7DD1DA0B_5876_CC30_41BC_AA4FF67C691D.label = IMG_20250303_095420_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_3.label = IMG_20250303_095420_00_merged_2026-04-06_20-48-27_capturadepantalla
-panorama_7DD1123F_5876_DC50_41D0_506C65630B8B.label = IMG_20250303_095522_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_4.label = IMG_20250303_095522_00_merged_2026-04-06_20-48-49_capturadepantalla
-panorama_7DD1CA85_5876_CC30_41BB_FE08B3CCBAAA.label = IMG_20250303_095612_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_5.label = IMG_20250303_095612_00_merged_2026-04-06_20-49-08_capturadepantalla
-panorama_7DD122B7_5876_FC50_41C4_F750CC8EF6E2.label = IMG_20250303_095738_00_merged
-panorama_7DD1EADA_5876_CDD0_41C8_78C34A877A6F.label = IMG_20250303_100015_00_merged
-panorama_7DD132EE_5876_DDF0_41A0_978A4577A468.label = IMG_20250303_100315_00_merged
-panorama_7DD1EB21_5876_CC70_41C1_83A7941DFB08.label = IMG_20250303_100544_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_6.label = IMG_20250303_100544_00_merged_2026-04-06_20-49-43_capturadepantalla
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_7.label = IMG_20250303_100544_00_merged_2026-04-06_20-49-51_capturadepantalla
-panorama_7DD17357_5876_BCD0_41C6_A90F32BE5C59.label = IMG_20250303_100643_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_8.label = IMG_20250303_100643_00_merged_2026-04-06_20-50-10_capturadepantalla
-panorama_7DD15B9B_5876_4C50_41A6_4D818055F5CF.label = IMG_20250303_100758_00_merged
-panorama_7DD103E1_5876_43F0_41C4_C1E2C92C85F9.label = IMG_20250303_100846_00_merged
-panorama_7DD17C05_5876_4430_41C9_C6B9647A5696.label = IMG_20250303_100927_00_merged
-panorama_7DD11414_5876_4450_41D1_8F22D74469B2.label = IMG_20250303_101105_00_merged
-panorama_7DD12C27_5876_4470_41D3_A3C3504AE854.label = IMG_20250303_101458_00_merged
-panorama_7DD2F41A_5876_4450_41D0_3555711ACC79.label = IMG_20250303_101556_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_9.label = IMG_20250303_101556_00_merged_2026-04-06_20-50-39_capturadepantalla
-panorama_7DD11C1B_5876_4450_41D1_BA4FCE0D673E.label = IMG_20250303_101740_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_10.label = IMG_20250303_101740_00_merged_2026-04-06_20-50-54_capturadepantalla
-panorama_7DD3241A_5877_C450_41D2_CF7078F3097B.label = IMG_20250303_101931_00_merged
-panorama_7DD30C61_5877_C4F0_41D5_735D52675761.label = IMG_20250303_102145_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_11.label = IMG_20250303_102145_00_merged_2026-04-06_20-51-15_capturadepantalla
-panorama_7DD354A7_5877_C470_41D3_687C85343A12.label = IMG_20250303_102200_00_merged
-panorama_7DD344ED_5877_C5F0_41C9_78AEA4864B4B.label = IMG_20250303_103116_00_173
-panorama_7DD36D31_5877_C450_41B4_A96CADA4D33A.label = IMG_20250303_103204_00_177
-panorama_7DD39578_5877_C4D0_41D2_3C45168576E4.label = IMG_20250303_103248_00_181
-panorama_7DD34DBF_5877_C450_41A1_A1E6A85A08C7.label = IMG_20250303_103506_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_12.label = IMG_20250303_103506_00_merged_2026-04-06_20-51-58_capturadepantalla
-panorama_7DD385BD_5876_4450_41D5_4FFECEC4FBF0.label = IMG_20250303_103821_00_197
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_13.label = IMG_20250303_103821_00_197_2026-04-06_20-52-14_capturadepantalla
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_14.label = IMG_20250303_103821_00_197_2026-04-06_20-52-33_capturadepantalla
-panorama_7DD265B1_5876_4450_41A9_C5B113CC4907.label = IMG_20250303_153002_00_merged
-panorama_7DD38D83_5876_4430_41D5_75C07646B2FD.label = IMG_20250303_153102_00_merged
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8_15.label = IMG_20250303_153102_02_merged_2026-04-06_20-53-31_capturadepantalla
-album_4D5AD055_6408_F08E_41C3_DF55DA10EBB8.label = Álbum de Fotos IMG_20250303_094238_00_merged_2026-04-06_20-42-31_capturadepantalla
+photo_B461B708_8B98_7687_41D4_2DFAE6DB3C70.label = IMG_1445
+album_5FB09366_630F_713B_4177_D39E1726234E.label = Álbum de Fotos IMG_20250303_094238_00_merged
 
 ## Skin
 
@@ -103,19 +122,19 @@ Button_16C11FB7_34C2_0B38_41BF_AB7125EA3C66.label = Más Información por
 Button_2A017319_31E8_12BF_41B4_FB4E17369DEA.label = Precios
 Button_062AF830_1140_E215_418D_D2FC11B12C47_mobile.label = TE ESPERAMOS:
 Button_062AF830_1140_E215_418D_D2FC11B12C47.label = TE ESPERAMOS:
-Button_28A5B7A1_31D8_318F_41A5_C9A18001A938.label = €
 Button_29CA22CE_34C2_1568_41C0_78B20ACC03B5.label = €
+Button_28A5B7A1_31D8_318F_41A5_C9A18001A938.label = €
 
 ### Etiqueta
 Label_15875210_34C2_14F8_41BE_F30D9C6E225C.text = +34-673.414.752
 Label_17DE04AA_34C2_1D28_41A1_A76E89DA2D38.text = +34-673.414.752
 Label_2A8D9AC2_34DE_1558_41A2_9544C9A0AB4E.text = 17€ Por Persona
+Label_2E931F73_34BE_0B38_41CA_451EFD34886A.text = 20€ Por persona
 Label_0C5F23A8_3BA0_A6FF_419F_468451E37918.text = ALBERGUE REDONDELA 
 Label_0E9CEE5D_36F3_E64E_419C_5A94FA5D3CA1.text = INFORMACIÓN
 Label_15DB5B77_34C6_0B38_41C8_0635D4A48DB3.text = Más Información por
-Label_2E931F73_34BE_0B38_41CA_451EFD34886A.text = OFERTAS DEL AÑO
-Label_47551C0C_7D15_5D13_41DF_0E447BD75F32.text = Santiago de Vilavella
 Label_0C5F13A8_3BA0_A6FF_41BD_E3D21CFCE151.text = Santiago de Vilavella.
+Label_47551C0C_7D15_5D13_41DF_0E447BD75F32.text = Santiago de Vilavella.
 
 ### Imágen
 Image_04A67676_62CC_6979_41D3_96DA202D7B6B.url = skin/Image_04A67676_62CC_6979_41D3_96DA202D7B6B_es.jpg
@@ -126,21 +145,25 @@ Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A.url = skin/Image_062A182F_1140_E20B_4
 Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_mobile.url = skin/Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_mobile_es.jpg
 
 ### Texto Multilínea
-HTMLText_062AD830_1140_E215_41B0_321699661E7F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.610000000000008vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:7.61vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Albergue</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Santiago de Vilavella.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.7vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:1.96vh;font-family:'Montserrat';"><B>Este céntrico albergue se encuentra junto al Camino de Santiago, a 1 km de la estación de tren de Rendondela y a 5 del mirador de Campo da Rata, donde se encuentra el conocido como “el mejor banco del mundo”..</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Las habitaciones, compartidas o privadas, son funcionales y cuentan con Wi‑Fi gratis, taquillas, baño común y cama con cortinas de privacidad.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>El albergue sirve desayuno por un suplemento y dispone de cafetería vistosa y sencilla, guardabicis y lavandería.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>DONEC FEUGIAT:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.199999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Horario: </SPAN></DIV><DIV STYLE="text-align:left;font-size:1.199999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de entrada: 12:00</SPAN></DIV><DIV STYLE="text-align:left;font-size:1.199999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de salida: 9:30</SPAN></DIV><p STYLE="margin:0; line-height:1.96vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Traslado al aeropuerto:</B></SPAN></SPAN></DIV></div>
-HTMLText_062AD830_1140_E215_41B0_321699661E7F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.610000000000008vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:7.61vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Albergue</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Santiago de Vilavella.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.7vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:1.96vh;font-family:'Montserrat';"><B>Este céntrico albergue se encuentra junto al Camino de Santiago, a 1 km de la estación de tren de Rendondela y a 5 del mirador de Campo da Rata, donde se encuentra el conocido como “el mejor banco del mundo”..</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Las habitaciones, compartidas o privadas, son funcionales y cuentan con Wi‑Fi gratis, taquillas, baño común y cama con cortinas de privacidad.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>El albergue sirve desayuno por un suplemento y dispone de cafetería vistosa y sencilla, guardabicis y lavandería.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>DONEC FEUGIAT:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.199999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Horario: </SPAN></DIV><DIV STYLE="text-align:left;font-size:1.199999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de entrada: 12:00</SPAN></DIV><DIV STYLE="text-align:left;font-size:1.199999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de salida: 9:30</SPAN></DIV><p STYLE="margin:0; line-height:1.96vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.9599999999999975vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Traslado al aeropuerto:</B></SPAN></SPAN></DIV></div>
+HTMLText_062AD830_1140_E215_41B0_321699661E7F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.610000000000002vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:7.61vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Albergue</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Santiago de Vilavella.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.7vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:1.96vh;font-family:'Montserrat';"><B>Este céntrico albergue se encuentra junto al Camino de Santiago, a 1 km de la estación de tren de Rendondela y a 5 del mirador de Campo da Rata, donde se encuentra el conocido como “el mejor banco del mundo”..</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Las habitaciones, compartidas o privadas, son funcionales y cuentan con Wi‑Fi gratis, taquillas, baño común y cama con cortinas de privacidad.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>El albergue sirve desayuno por un suplemento y dispone de cafetería vistosa y sencilla, guardabicis y lavandería.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>DONEC FEUGIAT:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.1999999999999986vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Horario: </SPAN></DIV><DIV STYLE="text-align:left;font-size:1.1999999999999986vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de entrada: 12:00</SPAN></DIV><DIV STYLE="text-align:left;font-size:1.1999999999999986vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de salida: 9:30</SPAN></DIV><p STYLE="margin:0; line-height:1.96vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Traslado al aeropuerto:</B></SPAN></SPAN></DIV></div>
+HTMLText_062AD830_1140_E215_41B0_321699661E7F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.610000000000002vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:7.61vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Albergue</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.699999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.7vh;font-family:'Montserrat';"><B>Santiago de Vilavella.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.7vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#f7931e;font-size:1.96vh;font-family:'Montserrat';"><B>Este céntrico albergue se encuentra junto al Camino de Santiago, a 1 km de la estación de tren de Rendondela y a 5 del mirador de Campo da Rata, donde se encuentra el conocido como “el mejor banco del mundo”..</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Las habitaciones, compartidas o privadas, son funcionales y cuentan con Wi‑Fi gratis, taquillas, baño común y cama con cortinas de privacidad.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>El albergue sirve desayuno por un suplemento y dispone de cafetería vistosa y sencilla, guardabicis y lavandería.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>DONEC FEUGIAT:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.1999999999999986vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Horario: </SPAN></DIV><DIV STYLE="text-align:left;font-size:1.1999999999999986vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de entrada: 12:00</SPAN></DIV><DIV STYLE="text-align:left;font-size:1.1999999999999986vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;">Hora de salida: 9:30</SPAN></DIV><p STYLE="margin:0; line-height:1.96vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.959999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.96vh;font-family:'Montserrat';"><B>Traslado al aeropuerto:</B></SPAN></SPAN></DIV></div>
 
 ## Tour
 
 ### Descripción
 
 ### Título
-tour.name = Albergue Santiago de Vilavella 1 (Duplicado)
+tour.name = Albergue Santiago de Vilavella 2 (Duplicado)
 
 ## Ventana
 
 ### Cuerpo
+htmlText_CB71E301_8B98_0E89_41D7_DF60085F350A.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">1 Hornilla electrica de 2 platos, 2500w</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">1 Hornilla electrica de 1 pato,   1200w.</SPAN></DIV></BODY></HTML></div>
 htmlText_23BAE6FD_62FB_FCF3_41B6_4475544F79B5.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><B><U>Albergue Santiago de Vilavella:</U></B></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Telefono:+34-673414752</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Gimail- reservas@redondelalbergue.com</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Horario: </SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Hora de entrada: 12:00</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Hora de salida: 9:30</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV></BODY></HTML></div>
+htmlText_C9978F80_8B98_1587_41D6_A51E51BEBAA4.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Maquna de cafe expreso de alta calidad.</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">El mejor cafe recien molida.</SPAN></DIV></BODY></HTML></div>
 
 ### Título
-window_4EE0403A_640B_B0FA_41D3_BD0A08AF0674.title = Galeria de fotos
-window_497D03D1_641F_B786_41B5_725DC5428A97.title = Galeria de fotos
+window_58497D8A_630F_310B_41D3_46EB5F825D33.title = Fotos Albergue
+window_3161DF5D_7C6B_98AC_41C1_1C66FC530DC4.title = Fotos Albergue
+window_CB7D62FB_8B98_0F79_41C1_946DD6FB8A85.title = HORNILLAS ELECTRICAS.
+window_C9984F80_8B98_1587_41A9_110E22EAA59E.title = MAQUINA DE CEFE EXPRESO.
